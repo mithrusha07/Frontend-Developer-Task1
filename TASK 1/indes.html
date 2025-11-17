@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mithrusha S T - Portfolio</title>
+
+  <!-- Google Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome for social icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+
+  <style>
+    :root {
+      --primary: #9b8bff;
+      --background: #000000;
+      --text: #f5f5f5;
+      --accent: #ff79c6;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: var(--background);
+      color: var(--text);
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: var(--primary);
+      margin-top: 20px;
+    }
+
+    header h2 {
+      color: #bbb;
+      margin-bottom: 20px;
+    }
+
+    /* Hire Me / Contact Button */
+    .hire-me-btn {
+      display: inline-block;
+      margin: 15px 0 30px 0;
+      padding: 12px 30px;
+      font-size: 18px;
+      color: white;
+      background-color: var(--primary);
+      border-radius: 25px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .hire-me-btn:hover {
+      background-color: var(--accent);
+      transform: scale(1.1);
+    }
+
+    /* Animated profile image */
+    .profile-container {
+      position: relative;
+      display: inline-block;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .profile-container::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      box-shadow: 0 0 25px rgba(155, 139, 255, 0.6);
+      animation: glow 2s ease-in-out infinite alternate;
+      z-index: 0;
+    }
+
+    .profile-container img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #222;
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 15px rgba(155, 139, 255, 0.4); }
+      to { box-shadow: 0 0 35px rgba(155, 139, 255, 0.8); }
+    }
+
+    /* Social links */
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 25px;
+    }
+
+    .social-links a {
+      text-decoration: none;
+      color: var(--primary);
+      font-size: 2rem;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    .social-links a:hover {
+      transform: scale(1.2);
+      color: var(--accent);
+    }
+
+    section {
+      max-width: 750px;
+      margin: 40px auto;
+      background: #111;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(255, 255, 255, 0.05);
+    }
+
+    section p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #ddd;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      padding: 20px;
+      font-size: 0.95rem;
+      border-top: 1px solid #333;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+      section { margin: 20px 15px; padding: 30px 20px; }
+      .social-links a { font-size: 1.5rem; }
+      .hire-me-btn { font-size: 16px; padding: 10px 25px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="profile-container">
+     <img src="profile%201.jpg" alt="Mithrusha S T profile picture">
+
+
+    </div>
+
+    <h1>Mithrusha S T</h1>
+    <h2>Creative Web Developer & Designer</h2>
+
+    <!-- Hire Me / Contact Button -->
+    <a href="mailto:your.email@example.com" class="hire-me-btn">Hire Me</a>
+
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/mithrusha-s-t-217a2b32a/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="https://github.com/mithrusha07" target="_blank" rel="noopener noreferrer" title="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="#" target="_blank" title="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+  </header>
+
+  <section>
+    <p>
+      Hello! I’m <strong>Mithrusha S T</strong>, a creative learner passionate about designing and building beautiful, interactive web pages.  
+      I enjoy blending aesthetics with technology to create digital experiences that are modern, engaging, and user-friendly.  
+      Every day, I learn something new that brings me closer to becoming a professional front-end developer. 💻✨
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Mithrusha S T | Designed with 💜 and creativity
+  </footer>
+
+</body>
+</html>
